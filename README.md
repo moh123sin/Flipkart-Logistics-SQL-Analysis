@@ -2,8 +2,10 @@
 This project uses SQL to analyze logistics and delivery performance data. The goal is to identify delays, understand shipment patterns, and find opportunities to improve delivery efficiency.
 ---
 ## Project Preview
-(Add screenshot here)
----
+
+![Analysis](dashboard-preview.png)
+
+![Insights](insights-preview.png)
 ## Tools Used
 - SQL
 - MySQL
